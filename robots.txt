@@ -1,4 +1,2 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://johnytm2004.github.io/so-sach/sitemap.xml

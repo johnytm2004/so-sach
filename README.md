@@ -1,6 +1,6 @@
-<p align="center"><a href="https://johnytm2004.github.io/so-sach/"><img src="anh/bia.png" alt="Sổ Sách, phần mềm kế toán miễn phí cho doanh nghiệp vừa và nhỏ" width="860"></a></p>
+<p align="center"><a href="https://vsoft.id.vn/so-ke-toan/"><img src="anh/bia.png" alt="Sổ Kế Toán, phần mềm kế toán miễn phí cho doanh nghiệp vừa và nhỏ" width="860"></a></p>
 
-Trang giới thiệu **Sổ Sách**, phần mềm kế toán miễn phí chạy trên Windows.
+Trang giới thiệu **Sổ Kế Toán**, phần mềm kế toán miễn phí chạy trên Windows.
 
-- Xem trang: https://johnytm2004.github.io/so-sach/
+- Xem trang: https://vsoft.id.vn/so-ke-toan/
 - Tải phần mềm: https://github.com/johnytm2004/SoSach-Update/releases/latest
